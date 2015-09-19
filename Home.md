@@ -1,2 +1,0 @@
-## Contents
-- Development History
