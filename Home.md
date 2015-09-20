@@ -1,1 +1,1 @@
-This project is for my practices for Web application, Database handling
+This project is for my study on Web application, Database handling
