@@ -4,7 +4,8 @@
 + Decide to use bootstrap 
  + install bootstrap (3.3.5) & jquery (2.1.4)
 + Understanding django-migration
- + don't edit manually <app>/migrations/*.py
+ + don't edit manually <app>/migrations/*.py or database schema
+ + whenever editting model.py, migrations should be done
 
 #### 2015-09-19
 + Study on DB model design by using https://www.draw.io/
