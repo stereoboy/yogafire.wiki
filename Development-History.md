@@ -1,6 +1,10 @@
 #### 2015-09-20
 + Put sample data into db
  + class:Vinyasa, lesson:Shoulder
++ Decide to use bootstrap 
+ + install bootstrap (3.3.5) & jquery (2.1.4)
++ Understanding django-migration
+ + don't edit manually <app>/migrations/*.py
 
 #### 2015-09-19
 + Study on DB model design by using https://www.draw.io/
