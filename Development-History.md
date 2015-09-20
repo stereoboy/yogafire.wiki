@@ -1,6 +1,7 @@
 #### 2015-09-20
 + Put sample data into db
  + class:Vinyasa, lesson:Shoulder
+
 #### 2015-09-19
 + Study on DB model design by using https://www.draw.io/
 + ER Design
