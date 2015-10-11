@@ -1,3 +1,6 @@
+#### 2015-10-11
++ layout design using bootstrap
+
 #### 2015-09-20
 + Put sample data into db
  + class:Vinyasa, lesson:Shoulder
